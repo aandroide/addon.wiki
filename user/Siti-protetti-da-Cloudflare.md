@@ -6,6 +6,12 @@ Alcuni canali hanno protezioni anti bot: prima di aprirsi mostrano una verifica 
   <em>La verifica vista dal browser del PC</em>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/aandroide/addon/img/siti-protetti_verifica-android.png" width="350" alt="Verifica di sicurezza nell'app S4Me Assistant su Android" />
+  <br>
+  <em>La verifica nell'app S4Me Assistant su Android</em>
+</p>
+
 S4Me la supera con una di queste due app:
 
 | Metodo | Cos'è | Quando sceglierlo |
