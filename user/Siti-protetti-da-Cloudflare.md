@@ -57,6 +57,12 @@ Se sul tuo dispositivo non si può installare, per esempio su Android, S4Me chie
 
 Se l'app è già sul dispositivo scegli **Già installata**.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/aandroide/addon/img/siti-protetti_app.png" width="350" alt="S4Me Assistant pronta" />
+  <br>
+  <em>L'app pronta, con l'indirizzo da scrivere in S4Me se Kodi è su un altro dispositivo</em>
+</p>
+
 ### S4Me Assistant con Kodi su un computer
 1. Scegli **QR code** e inquadralo con il dispositivo Android per scaricare l'app.
 2. Installa l'app, aprila e concedi i permessi. I due dispositivi devono essere nella stessa rete.
