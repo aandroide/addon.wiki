@@ -1,4 +1,12 @@
-Alcuni canali hanno protezioni anti bot: prima di aprirsi mostrano una verifica ("Just a moment...") che Kodi non può superare da solo. S4Me la supera con una di queste due app:
+Alcuni canali hanno protezioni anti bot: prima di aprirsi mostrano una verifica come questa, che Kodi non può superare da solo.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/aandroide/addon/img/siti-protetti_verifica-pc.png" width="650" alt="Verifica di sicurezza vista dal browser del PC" />
+  <br>
+  <em>La verifica vista dal browser del PC</em>
+</p>
+
+S4Me la supera con una di queste due app:
 
 | Metodo | Cos'è | Quando sceglierlo |
 |---|---|---|
